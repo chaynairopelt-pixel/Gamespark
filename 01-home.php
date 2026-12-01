@@ -28,10 +28,9 @@
     <a class="hero-feature cover-<?php echo e(game_tone($featuredGame)) ?>"
         href="09-detail-game.php?id=<?php echo e($featuredGame['id']) ?>">
         <?php if (! empty($featuredGame['image'])): ?><img class="game-thumbnail"
-            src="<?php echo e($featuredGame['image']) ?>" alt="" loading="lazy"><?php endif; ?>
+            src="<?php echo e($featuredGame['image']) ?>" alt="" loading="lazy"><?php else: ?><span class="feature-art-symbol" aria-hidden="true">✦</span><?php endif; ?>
         <span class="hero-feature-glow"></span><span class="feature-topline"><span class="live-tag">★ HOOGSTE
                 RATING</span><span><?php echo count($catalog) ?> GAMES</span></span>
-        <span class="feature-art-symbol" aria-hidden="true">✦</span>
         <span class="feature-bottom"><span class="feature-category"><?php echo e($featuredGame['genre']) ?> ·
                 <?php echo e($featuredGame['release_year']) ?></span><strong><?php echo e($featuredGame['title']) ?></strong><span
                 class="feature-rating"><?php echo $featuredGame['rating'] !== null ? '★ ' . e($featuredGame['rating']) : 'Nog geen rating' ?>

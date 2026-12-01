@@ -21,9 +21,9 @@ include __DIR__ . '/includes/layout-start.php';
 <?php if ($selectedGame !== null): ?>
 <a class="back-link" href="02-games.php">← <span>Terug naar gamebibliotheek</span></a>
 <section class="detail-hero">
-    <div class="detail-art cover-<?= e(game_tone($selectedGame)) ?>"><span class="cover-orbit"
-            aria-hidden="true"></span><?php if (!empty($selectedGame['image'])): ?><img class="game-thumbnail"
-            src="<?= e($selectedGame['image']) ?>" alt=""><?php endif; ?><span class="detail-art-mark">✳</span><span
+    <div class="detail-art cover-<?= e(game_tone($selectedGame)) ?>"><?php if (!empty($selectedGame['image'])): ?><img class="game-thumbnail"
+            src="<?= e($selectedGame['image']) ?>" alt=""><?php else: ?><span class="cover-orbit"
+            aria-hidden="true"></span><span class="detail-art-mark">✳</span><?php endif; ?><span
             class="cover-label"><?= e($selectedGame['genre']) ?> · <?= e($selectedGame['release_year']) ?></span><span
             class="cover-title"><?= e($selectedGame['title']) ?></span></div>
     <div class="detail-copy">

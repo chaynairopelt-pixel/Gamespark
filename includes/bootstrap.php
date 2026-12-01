@@ -35,8 +35,7 @@ function game_card(array $game, string $extraClass = ''): void
     ?>
     <article class="game-card <?= e($extraClass) ?>">
       <a class="game-cover cover-<?= e(game_tone($game)) ?>" href="09-detail-game.php?id=<?= e($game['id']) ?>" aria-label="Bekijk <?= e($game['title']) ?>">
-        <span class="cover-orbit" aria-hidden="true"></span>
-        <?php if (!empty($game['image'])): ?><img class="game-thumbnail" src="<?= e($game['image']) ?>" alt="" loading="lazy"><?php endif; ?>
+        <?php if (!empty($game['image'])): ?><img class="game-thumbnail" src="<?= e($game['image']) ?>" alt="" loading="lazy"><?php else: ?><span class="cover-orbit" aria-hidden="true"></span><?php endif; ?>
         <span class="cover-label"><?= e($game['genre']) ?> <span>·</span> <?= e($game['release_year']) ?></span>
         <span class="cover-title"><?= e($game['title']) ?></span>
         <span class="cover-arrow" aria-hidden="true">↗</span>

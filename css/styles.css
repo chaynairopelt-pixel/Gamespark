@@ -254,7 +254,7 @@ h1, h2 { font-family: 'Segoe UI', Arial, sans-serif; }
 .cover-orbit::before, .cover-orbit::after { position: absolute; border: 1px solid #ffffff66; border-radius: 50%; content: ''; }
 .cover-orbit::before { inset: 14%; transform: rotate(65deg); }
 .cover-orbit::after { top: 27%; left: 25%; width: 12px; height: 12px; border: 0; background: #fff; box-shadow: 0 0 30px 8px #fff8; }
-.game-thumbnail { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .63; mix-blend-mode: screen; }
+.game-thumbnail { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; mix-blend-mode: normal; filter: none; }
 .cover-orbit { z-index: 1; }
 .cover-label { position: absolute; z-index: 2; top: 17px; left: 17px; color: #ffffffcc; font-size: 8px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
 .cover-label span { padding: 0 4px; }
@@ -288,9 +288,7 @@ h1, h2 { font-family: 'Segoe UI', Arial, sans-serif; }
 .collection-promo h2 { margin: 3px 0 3px; font-size: 20px; letter-spacing: -.5px; }
 .collection-promo p { margin: 0; color: var(--muted); font-size: 12px; }
 .collection-promo > .button { margin-left: auto; flex: 0 0 auto; }
-.hero-feature > .game-thumbnail { opacity: .42; mix-blend-mode: soft-light; }
 .hero-feature .cover-orbit { top: 12%; right: -10%; width: 81%; }
-.detail-art > .game-thumbnail { opacity: .7; }
 
 .page-intro { padding: 60px 0 27px; }
 .page-intro h1 { margin: 12px 0 7px; font-size: clamp(38px, 4vw, 52px); letter-spacing: -2.4px; }
