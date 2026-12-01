@@ -1,15 +1,15 @@
 const navigationLinks = [
-  ["Home", "01-home.php", "Home"],
-  ["Games", "02-games.php", "Games"],
-  ["Over ons", "03-over-ons.php", "Over ons"],
-  ["Login", "04-login.php", "Login"],
-  ["Overzicht", "05-overzicht-games.php", "Overzicht"],
-  ["Aanmaken", "06-aanmaken.php", "Aanmaken"],
-  ["Updaten", "07-updaten.php", "Updaten"],
-  ["Contact", "08-contact.php", "Contact"],
-  ["Details", "09-detail-game.php", "Details"],
+  ["Home", "home.php", "Home"],
+  ["Games", "games.php", "Games"],
+  ["Over ons", "about.php", "Over ons"],
+  ["Login", "login.php", "Login"],
+  ["Overzicht", "game-overview.php", "Overzicht"],
+  ["Aanmaken", "add-game.php", "Aanmaken"],
+  ["Updaten", "edit-game.php", "Updaten"],
+  ["Contact", "contact.php", "Contact"],
+  ["Details", "game-detail.php", "Details"],
 ];
-const nav = (active) => `<div class="hd"><a class="logo" href="01-home.php"><span class="pad"></span>GameSpark</a><nav class="nav" aria-label="Paginanavigatie">${navigationLinks.map(([label, href, key]) => `<a href="${href}"${key === active ? ' class="on" aria-current="page"' : ""}>${label}</a>`).join("")}</nav><span class="user"></span></div>`;
+const nav = (active) => `<div class="hd"><a class="logo" href="home.php"><span class="pad"></span>GameSpark</a><nav class="nav" aria-label="Paginanavigatie">${navigationLinks.map(([label, href, key]) => `<a href="${href}"${key === active ? ' class="on" aria-current="page"' : ""}>${label}</a>`).join("")}</nav><span class="user"></span></div>`;
 const footer = `<div class="ft"><b>GameSpark</b><span>Over ons &nbsp;|&nbsp; Contact</span></div>`;
 const placeholder = (height, modifier = "") => `<div class="ph ph-${height}${modifier ? ` ${modifier}` : ""}"></div>`;
 const card = (name, rating, height = 70) => `<div class="card">${placeholder(height, "ph-card")}<div class="c"><span>${name}</span><span>★ ${rating}</span></div></div>`;

@@ -35,7 +35,7 @@ if ($hasImage) {
     $detailCoverClass .= " has-image";
 }
 ?>
-<a class="back-link" href="02-games.php">
+<a class="back-link" href="games.php">
     ← <span>Terug naar gamebibliotheek</span>
 </a>
 <section class="detail-hero">
@@ -88,7 +88,7 @@ if ($hasImage) {
         </dl>
         <?php if ($isAdmin): ?>
         <div class="detail-actions"><a class="button button-primary"
-                href="07-updaten.php?id=<?= e(
+                href="edit-game.php?id=<?= e(
                     $selectedGame["id"],
                 ) ?>">Game bewerken <span>→</span></a><form
                 class="delete-game-form" action="game-delete.php" method="post"
@@ -107,7 +107,7 @@ if ($hasImage) {
     <div class="section-heading">
         <div><span class="eyebrow">ANDERE GAMES IN DE BIBLIOTHEEK</span>
             <h2>Meer game-ervaringen</h2>
-        </div><a class="text-link" href="02-games.php">Alle games <span>→</span></a>
+        </div><a class="text-link" href="games.php">Alle games <span>→</span></a>
     </div>
     <div class="game-grid home-grid">
         <?php foreach ($relatedGames as $game): ?>
@@ -116,11 +116,11 @@ if ($hasImage) {
     </div>
 </section>
 <?php else: ?>
-<a class="back-link" href="02-games.php">← <span>Terug naar gamebibliotheek</span></a>
+<a class="back-link" href="games.php">← <span>Terug naar gamebibliotheek</span></a>
 <section class="empty-collection"><span>✳</span>
     <h2>Game niet gevonden.</h2>
     <p>Deze game staat niet (meer) in de gedeelde bibliotheek.</p><a class="button button-primary"
-        href="02-games.php">Bekijk games <span>→</span></a>
+        href="games.php">Bekijk games <span>→</span></a>
 </section>
 <?php endif; ?>
 <?php include __DIR__ . "/includes/layout-end.php"; ?>

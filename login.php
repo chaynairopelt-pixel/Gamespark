@@ -20,7 +20,7 @@ include __DIR__ . "/includes/layout-start.php";
         <?php if ($isAdmin): ?>
         <h1>Welkom, Liam.</h1>
         <p>Je bent ingelogd. Je kunt games nu bewerken en verwijderen.</p>
-        <div class="team-access-card"><a class="button button-primary" href="05-overzicht-games.php">Naar gameoverzicht
+        <div class="team-access-card"><a class="button button-primary" href="game-overview.php">Naar gameoverzicht
                 <span>→</span></a></div>
         <?php else: ?>
         <h1>Admin <span>login.</span></h1>

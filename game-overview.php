@@ -6,7 +6,7 @@ require __DIR__ . "/includes/bootstrap.php";
 $pageTitle = "Gameoverzicht — GameSpark";
 $activePage = "collection";
 $catalogResults = filtered_games($db, "title");
-$filterAction = "05-overzicht-games.php";
+$filterAction = "game-overview.php";
 $filterAriaLabel = "Gameoverzicht filteren";
 $ratingFilterLabel = "Beoordeling";
 $defaultSort = "title";
@@ -26,7 +26,7 @@ include __DIR__ . "/includes/layout-start.php";
     <div class="collection-stat"><strong><?= count(
         $catalogResults,
     ) ?></strong><span>van <?= count($catalog) ?>
-            games</span></div><a class="button button-primary" href="06-aanmaken.php"><span>＋</span> Game toevoegen</a>
+            games</span></div><a class="button button-primary" href="add-game.php"><span>＋</span> Game toevoegen</a>
 </div>
 <?php include __DIR__ . "/includes/game-filters.php"; ?>
 <div class="table-wrap">
@@ -55,7 +55,7 @@ include __DIR__ . "/includes/layout-start.php";
                         ) ?>"
                         aria-hidden="true">✦</span><?php endif; ?></td>
                 <td><a class="table-game-title"
-                        href="09-detail-game.php?id=<?= e(
+                        href="game-detail.php?id=<?= e(
                             $game["id"],
                         ) ?>"><?= e($game["title"]) ?></a><span
                         class="table-game-meta"><?= e(
@@ -71,10 +71,10 @@ include __DIR__ . "/includes/layout-start.php";
                     ? "★ " . e($game["rating"]) . " / 10"
                     : "—" ?></td>
                 <td class="table-actions"><a
-                        href="09-detail-game.php?id=<?= e(
+                        href="game-detail.php?id=<?= e(
                             $game["id"],
                         ) ?>">Bekijken</a><?php if ($isAdmin): ?><a
-                        href="07-updaten.php?id=<?= e(
+                        href="edit-game.php?id=<?= e(
                             $game["id"],
                         ) ?>">Bewerken</a><form
                         class="delete-game-form table-delete-form" action="game-delete.php" method="post"
@@ -98,6 +98,6 @@ include __DIR__ . "/includes/layout-start.php";
 ): ?><section class="empty-collection"><span>✳</span>
     <h2>Geen games gevonden.</h2>
     <p>Pas de filters aan of voeg een game toe aan de bibliotheek.</p><a class="button button-primary"
-        href="06-aanmaken.php">Game toevoegen <span>→</span></a>
+        href="add-game.php">Game toevoegen <span>→</span></a>
 </section><?php endif; ?>
 <?php include __DIR__ . "/includes/layout-end.php"; ?>

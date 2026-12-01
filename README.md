@@ -8,7 +8,7 @@ Importeer [`database.sql`](./database.sql) in phpMyAdmin voor MySQL. De PHP-app 
 
 ## PHP-pagina's
 
-Elke route (`01-home.php` tot en met `09-detail-game.php`) heeft zijn eigen PHP-pagina. Gedeelde database- en presentatiefuncties staan in `includes/bootstrap.php`; de algemene paginakop, voettekst en het gameformulier zijn herbruikbare includes. De oude centrale renderer `site.php` is verwijderd.
+Elke pagina heeft een duidelijke PHP-bestandsnaam, zoals `home.php`, `games.php` en `game-detail.php`. Gedeelde database- en presentatiefuncties staan in `includes/bootstrap.php`; de algemene paginakop, voettekst, filters en het gameformulier zijn herbruikbare includes. De oude centrale renderer `site.php` is verwijderd.
 
 ## Adminlogin
 

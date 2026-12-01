@@ -17,7 +17,7 @@ include __DIR__ . "/includes/layout-start.php";
         <p>Liam test games, schrijft korte reviews en deelt zijn ervaringen met GameSpark. Met dit centrale overzicht
             kan het team zien welke titels hij al heeft gespeeld en wat hij nog wil proberen.</p>
         <p>Platform, genre, speelstatus en rating staan samen op één plek. Collega’s gebruiken die informatie als
-            inspiratie voor reviews en aanbevelingen.</p><a class="button button-primary" href="02-games.php">Bekijk het
+            inspiratie voor reviews en aanbevelingen.</p><a class="button button-primary" href="games.php">Bekijk het
             overzicht <span>↗</span></a>
     </div>
 </section>

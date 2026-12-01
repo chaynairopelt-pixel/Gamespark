@@ -68,14 +68,14 @@ $genreIsCustom =
     !in_array($formGame["genre"], $genreOptions, true);
 ?>
 
-<a class="back-link" href="05-overzicht-games.php">← <span>Terug naar gameoverzicht</span></a>
+<a class="back-link" href="game-overview.php">← <span>Terug naar gameoverzicht</span></a>
 
 <?php if ($page === "edit" && $editGame === null): ?>
     <section class="empty-collection">
         <span>✳</span>
         <h2>Game niet gevonden.</h2>
         <p>Deze game bestaat niet (meer) in de gedeelde bibliotheek.</p>
-        <a class="button button-primary" href="05-overzicht-games.php">
+        <a class="button button-primary" href="game-overview.php">
             Terug naar overzicht <span>→</span>
         </a>
     </section>
@@ -243,7 +243,7 @@ $genreIsCustom =
             <?php endif; ?>
 
             <div class="form-actions">
-                <a class="button button-quiet" href="05-overzicht-games.php">Annuleren</a>
+                <a class="button button-quiet" href="game-overview.php">Annuleren</a>
                 <button class="button button-primary" type="submit">
                     <?= e($submitLabel) ?> <span>→</span>
                 </button>

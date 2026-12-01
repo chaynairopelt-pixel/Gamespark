@@ -5,7 +5,7 @@ require __DIR__ . "/includes/bootstrap.php";
 require __DIR__ . "/includes/game-actions.php";
 
 if (!$isAdmin) {
-    header("Location: 04-login.php");
+    header("Location: login.php");
     exit();
 }
 
@@ -21,7 +21,7 @@ if ($requestedId !== false && $requestedId !== null) {
 }
 $formGame = $editGame;
 $formError = null;
-$formAction = "07-updaten.php?id=" . rawurlencode((string) $requestedId);
+$formAction = "edit-game.php?id=" . rawurlencode((string) $requestedId);
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     if (!csrf_token_is_valid($_POST["_csrf"] ?? null)) {
@@ -33,7 +33,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     } else {
         $result = save_game_from_form($db, $_POST, $_FILES, $requestedId);
         if ($result["id"] !== null) {
-            header("Location: 09-detail-game.php?id=" . $result["id"], true, 303);
+            header("Location: game-detail.php?id=" . $result["id"], true, 303);
             exit();
         }
         http_response_code($result["status"]);

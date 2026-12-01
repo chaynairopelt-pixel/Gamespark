@@ -33,5 +33,5 @@ if ($statement->rowCount() === 0) {
     exit("Deze game is niet gevonden.");
 }
 
-header("Location: 05-overzicht-games.php", true, 303);
+header("Location: game-overview.php", true, 303);
 exit();

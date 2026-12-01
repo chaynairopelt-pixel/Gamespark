@@ -10,7 +10,7 @@ $activePage = "collection";
 $formGame = null;
 $editGame = null;
 $formError = null;
-$formAction = "06-aanmaken.php";
+$formAction = "add-game.php";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     if (!csrf_token_is_valid($_POST["_csrf"] ?? null)) {
@@ -21,7 +21,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         $result = save_game_from_form($db, $_POST, $_FILES, null);
         if ($result["id"] !== null) {
             header(
-                "Location: 09-detail-game.php?id=" . $result["id"],
+                "Location: game-detail.php?id=" . $result["id"],
                 true,
                 303,
             );

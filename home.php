@@ -44,10 +44,10 @@ include __DIR__ . "/includes/layout-start.php";
             de wishlist staat.
         </p>
         <div class="hero-actions">
-            <a class="button button-primary" href="02-games.php">
+            <a class="button button-primary" href="games.php">
                 Bekijk alle games <span>↗</span>
             </a>
-            <a class="button button-quiet" href="06-aanmaken.php">＋ Game toevoegen</a>
+            <a class="button button-quiet" href="add-game.php">＋ Game toevoegen</a>
         </div>
         <div class="hero-proof">
             <span class="proof-stars">★★★★★</span>
@@ -60,7 +60,7 @@ include __DIR__ . "/includes/layout-start.php";
     <?php if ($featuredGame !== null): ?>
         <a
             class="<?= e($featuredClass) ?>"
-            href="09-detail-game.php?id=<?= e($featuredGame["id"]) ?>"
+            href="game-detail.php?id=<?= e($featuredGame["id"]) ?>"
         >
             <?php if ($hasFeaturedImage): ?>
                 <img
@@ -98,7 +98,7 @@ include __DIR__ . "/includes/layout-start.php";
         <div class="hero-feature">
             <span class="feature-bottom">
                 <strong>De gamebibliotheek is nog leeg.</strong>
-                <a class="button button-primary" href="06-aanmaken.php">
+                <a class="button button-primary" href="add-game.php">
                     Voeg de eerste game toe
                 </a>
             </span>
@@ -115,7 +115,7 @@ include __DIR__ . "/includes/layout-start.php";
             <span class="eyebrow">RATINGS ALS REVIEWINSPIRATIE</span>
             <h2>Hoogst beoordeeld</h2>
         </div>
-        <a class="text-link" href="02-games.php">
+        <a class="text-link" href="games.php">
             Bekijk alle games <span>→</span>
         </a>
     </div>
@@ -136,7 +136,7 @@ include __DIR__ . "/includes/layout-start.php";
             statussen en ratings.
         </p>
     </div>
-    <a class="button button-primary" href="05-overzicht-games.php">
+    <a class="button button-primary" href="game-overview.php">
         Open gameoverzicht <span>→</span>
     </a>
 </section>

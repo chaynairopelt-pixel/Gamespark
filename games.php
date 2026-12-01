@@ -6,7 +6,7 @@ require __DIR__ . "/includes/bootstrap.php";
 $pageTitle = "Ontdek games — GameSpark";
 $activePage = "games";
 $catalogResults = filtered_games($db, "rating");
-$filterAction = "02-games.php";
+$filterAction = "games.php";
 $filterAriaLabel = "";
 $ratingFilterLabel = "Min. beoordeling";
 $defaultSort = "rating";
@@ -31,7 +31,7 @@ include __DIR__ . "/includes/layout-start.php";
             <a class="genre-filter<?php echo empty($_GET["genre"])
                 ? " is-selected"
                 : ""; ?>"
-                href="02-games.php">Alles<span>↗</span></a>
+                href="games.php">Alles<span>↗</span></a>
             <?php foreach ($genres as $genre): ?><a
                 class="genre-filter<?php echo ($_GET["genre"] ?? "") === $genre
                     ? " is-selected"

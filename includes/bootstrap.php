@@ -66,7 +66,7 @@ function game_card(array $game, string $extraClass = ""): void
     <article class="game-card <?= e($extraClass) ?>">
         <a class="<?= e(
             $coverClass,
-        ) ?>" href="09-detail-game.php?id=<?= e($game["id"]) ?>"
+        ) ?>" href="game-detail.php?id=<?= e($game["id"]) ?>"
             aria-label="Bekijk <?= e($game["title"]) ?>">
             <?php if ($hasImage): ?>
                 <img class="game-thumbnail" src="<?= e(
@@ -85,7 +85,7 @@ function game_card(array $game, string $extraClass = ""): void
         </a>
         <div class="game-card-content">
             <div class="game-name-line">
-                <a href="09-detail-game.php?id=<?= e(
+                <a href="game-detail.php?id=<?= e(
                     $game["id"],
                 ) ?>"><?= e($game["title"]) ?></a>
                 <span class="score">
@@ -99,7 +99,7 @@ function game_card(array $game, string $extraClass = ""): void
             <p><?= e(
                 $game["platform"],
             ) ?> <span>·</span> <?= e($game["genre"]) ?></p>
-            <a class="text-link" href="09-detail-game.php?id=<?= e(
+            <a class="text-link" href="game-detail.php?id=<?= e(
                 $game["id"],
             ) ?>">
                 Bekijk game <span aria-hidden="true">→</span>
