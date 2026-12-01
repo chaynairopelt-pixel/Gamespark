@@ -2,5 +2,14 @@
 /data/*.sqlite-*
 /images/covers/*
 !/images/covers/.gitkeep
+!/images/covers/91d085c3d44e1472d3567475d1803f31.jpg
+!/images/covers/downloaden (1).webp
+!/images/covers/downloaden (2).webp
+!/images/covers/ghost.webp
+!/images/covers/OIP (1).jpg
+!/images/covers/OIP (1).webp
+!/images/covers/OIP.webp
+!/images/covers/the-witcher-3-wild-hunt-jx4wknxpymnlbzbh.jpg
+!/images/covers/th.webp
 /.env
 /data/local-config.php

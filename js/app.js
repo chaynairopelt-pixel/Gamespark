@@ -1,8 +1,6 @@
 (() => {
   "use strict";
 
-  const page = document.querySelector(".page-shell")?.dataset.page || "";
-
   const feedback = (element, text, isError = false) => {
     if (!element) return;
     element.textContent = text;
@@ -28,10 +26,10 @@
     });
   });
 
-  if (page === "contact") {
-    const form = document.getElementById("contact-form");
+  const form = document.getElementById("contact-form");
+  if (form) {
     const message = document.getElementById("contact-feedback");
-    form?.addEventListener("submit", (event) => {
+    form.addEventListener("submit", (event) => {
       event.preventDefault();
       message.hidden = true;
       if (!form.reportValidity()) return;

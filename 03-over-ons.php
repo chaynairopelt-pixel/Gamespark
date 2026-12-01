@@ -1,13 +1,12 @@
 <?php
-    declare (strict_types = 1);
+declare(strict_types=1);
 
-    require __DIR__ . '/includes/bootstrap.php';
+require __DIR__ . "/includes/bootstrap.php";
 
-    $page       = 'about';
-    $pageTitle  = 'Over GameSpark';
-    $activePage = 'about';
+$pageTitle = "Over GameSpark";
+$activePage = "about";
 
-    include __DIR__ . '/includes/layout-start.php';
+include __DIR__ . "/includes/layout-start.php";
 ?>
 <section class="about-hero">
     <div class="about-art"><span class="about-art-ring"></span><span class="about-art-star">✳</span><span
@@ -36,4 +35,4 @@
         <p>Iedereen bekijkt dezelfde games in de centrale database, niet een privécollectie.</p>
     </article>
 </section>
-<?php include __DIR__ . '/includes/layout-end.php'; ?>
+<?php include __DIR__ . "/includes/layout-end.php"; ?>

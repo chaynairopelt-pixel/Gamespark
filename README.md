@@ -17,7 +17,7 @@ De gebruikersnaam is `liam`. Stel `GAMESPARK_ADMIN_PASSWORD` in als omgevingsvar
 Voor de lokale PHP-server in PowerShell: stel de variabele in voordat je de server start:
 
 ```powershell
-$env:GAMESPARK_ADMIN_PASSWORD = "vervang-dit-door-een-uniek-wachtwoord"
+$env:GAMESPARK_ADMIN_PASSWORD = "test1234"
 php -S 127.0.0.1:8000
 ```
 
@@ -29,7 +29,7 @@ Bij Laravel Herd wordt de omgevingsvariabele niet door PHP-FPM overgenomen. Zet 
 <?php
 
 return [
-    'GAMESPARK_ADMIN_PASSWORD' => 'vervang-dit-door-een-uniek-wachtwoord',
+    'GAMESPARK_ADMIN_PASSWORD' => 'test1234',
 ];
 ```
 

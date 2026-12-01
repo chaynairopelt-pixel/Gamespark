@@ -1,13 +1,12 @@
 <?php
 declare(strict_types=1);
 
-require __DIR__ . '/includes/bootstrap.php';
+require __DIR__ . "/includes/bootstrap.php";
 
-$page = 'contact';
-$pageTitle = 'Contact — GameSpark';
-$activePage = 'contact';
+$pageTitle = "Contact — GameSpark";
+$activePage = "contact";
 
-include __DIR__ . '/includes/layout-start.php';
+include __DIR__ . "/includes/layout-start.php";
 ?>
 <section class="page-intro compact-intro"><span class="eyebrow">WE HOREN GRAAG VAN JE</span>
     <h1>Even <span>bijpraten?</span></h1>
@@ -16,18 +15,18 @@ include __DIR__ . '/includes/layout-start.php';
 <section class="contact-layout">
     <form class="contact-form" id="contact-form">
         <div class="form-columns">
-            <label>Je naam <span>*</span><input name="name" autocomplete="name" required
+            <label><span class="field-label">Je naam <span>*</span></span><input name="name" autocomplete="name" required
                     placeholder="Hoe mogen we je noemen?"></label>
-            <label>E-mailadres <span>*</span><input name="email" type="email" autocomplete="email" required
+            <label><span class="field-label">E-mailadres <span>*</span></span><input name="email" type="email" autocomplete="email" required
                     placeholder="jij@voorbeeld.nl"></label>
-            <label class="subject-field">Onderwerp <span>*</span><select name="subject" required>
+            <label class="subject-field"><span class="field-label">Onderwerp <span>*</span></span><select name="subject" required>
                     <option value="">Kies een onderwerp</option>
                     <option>Algemene vraag</option>
                     <option>Idee of suggestie</option>
                     <option>Probleem met mijn collectie</option>
                     <option>Anders</option>
                 </select></label>
-            <label class="message-field">Je bericht <span>*</span><textarea name="message" rows="6" required
+            <label class="message-field"><span class="field-label">Je bericht <span>*</span></span><textarea name="message" rows="6" required
                     placeholder="Vertel ons waar je mee zit..."></textarea></label>
         </div>
         <p class="form-feedback" id="contact-feedback" role="status" hidden></p>
@@ -50,4 +49,4 @@ include __DIR__ . '/includes/layout-start.php';
         <div class="contact-aside-art"><span>GG</span><small>LET'S TALK GAMES</small></div>
     </aside>
 </section>
-<?php include __DIR__ . '/includes/layout-end.php'; ?>
+<?php include __DIR__ . "/includes/layout-end.php"; ?>
