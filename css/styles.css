@@ -413,6 +413,7 @@ select { cursor: pointer; }
 .table-game-title:hover { color: var(--purple); }
 .table-game-meta { display: block; margin-top: 3px; color: var(--subtle); font-size: 9px; }
 .table-actions { white-space: nowrap; }
+.table-actions form { display: inline; margin: 0; }
 .table-actions a, .table-actions button { display: inline-block; margin-right: 7px; border: 0; padding: 3px 0; background: transparent; color: #c4b1f5; cursor: pointer; font-size: 10px; text-decoration: none; }
 .table-actions a:hover, .table-actions button:hover { color: var(--text); }
 .table-actions .delete-game { color: var(--danger); }
