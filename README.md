@@ -34,3 +34,4 @@ return [
 ```
 
 Het bestand wordt alleen gebruikt als de omgevingsvariabele niet is ingesteld. Wijzig het wachtwoord naar wens; de login is direct actief zonder Herd te herstarten. Gebruik een PHP-bestand zodat nginx het wachtwoord niet als platte tekst kan serveren.
+Gamespark.test
